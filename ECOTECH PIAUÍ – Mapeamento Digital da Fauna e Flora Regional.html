@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Mapeamento digital da fauna e flora do Delta do Parnaíba: catálogo, mapa e fichas de Biologia, Química e Filosofia.">
+<title>ECOTECH PIAUÍ – Mapeamento Digital da Fauna e Flora Regional</title>
+<style>
+:root{--g:#14532d;--m:#2f855a;--s:#f5efe0;--c:#fff;--t:#1f2933;--b:#1e6fa8;--w:#cfe6f5;--l:#d8d0bb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--g:#8fd3a8;--m:#3d9d6a;--s:#14201a;--c:#1d2b24;--t:#e8efe9;--b:#6bb3e6;--w:#173246;--l:#34453b}}
+*{box-sizing:inherit}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--s);color:var(--t)}
+header{background:var(--g);color:#fff;padding:.6rem 1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+header a{color:#fff;text-decoration:none;padding:.5rem .6rem;border-radius:6px;display:inline-block}
+header .logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+nav{display:flex;flex-wrap:wrap;gap:.2rem}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+header a[aria-current=page]{background:var(--m)}
+main{max-width:1000px;margin:0 auto;padding:1rem}
+h1,h2,h3{color:var(--g);line-height:1.2}
+.hero{background:linear-gradient(135deg,var(--w),var(--c));border-radius:14px;padding:1.4rem;border:1px solid var(--l)}
+.grid{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:.9rem;color:inherit;text-decoration:none;display:block}
+a.card:hover{border-color:var(--m)}
+.btn,button,select,input{font:inherit;min-height:44px}
+.btn,button{background:var(--m);color:#fff;border:0;border-radius:8px;padding:.5rem 1rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.o{background:var(--c);color:var(--g);border:2px solid var(--m)}button.o[aria-pressed=true]{background:var(--g);color:var(--c)}
+input,select{border:2px solid var(--l);border-radius:8px;padding:.4rem .6rem;background:var(--c);color:var(--t);max-width:100%}
+.ctl{display:flex;flex-wrap:wrap;gap:.6rem;align-items:end;margin-bottom:.8rem}.ctl label{display:flex;flex-direction:column;font-size:.85rem;font-weight:600}
+.tag{display:inline-block;font-size:.78rem;padding:.1rem .5rem;border-radius:99px;border:1px solid var(--m);margin:.1rem .2rem .1rem 0}
+.sci{font-style:italic}.na{color:#8a5a00;font-style:italic}@media(prefers-color-scheme:dark){.na{color:#f2b705}}
+section.f{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:1rem;margin:.8rem 0}
+.tw{overflow-x:auto}svg{max-width:100%;height:auto}
+.mk{cursor:pointer}.mk:hover circle,.mk:focus circle{stroke:#f2b705;stroke-width:4}
+footer{text-align:center;padding:1.5rem 1rem;font-size:.85rem}
+.warn{border-left:5px solid #f2b705;padding:.5rem .8rem;background:var(--c);border-radius:6px}
+:root{--sh:0 6px 22px rgba(20,83,45,.13)}
+body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(1100px 520px at 90% -10%,var(--w),transparent 60%),radial-gradient(800px 400px at -10% 40%,color-mix(in srgb,var(--m) 14%,transparent),transparent 60%),var(--s);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:#14532d}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:linear-gradient(90deg,#0f4c2a,#1b7a46);box-shadow:0 3px 16px rgba(0,0,0,.25);padding:.5rem clamp(.6rem,3vw,1.5rem);justify-content:space-between}
+header .logo{font-weight:800;font-size:1.2rem;padding:.4rem 0}header a{border-radius:99px;padding:.45rem .9rem;font-weight:600;font-size:.92rem;transition:background .2s}header a:hover{background:rgba(255,255,255,.18)}header a[aria-current=page]{background:#fff;color:#14532d}
+nav{overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap;white-space:nowrap;max-width:100%}nav::-webkit-scrollbar{display:none}
+@media(max-width:640px){header{flex-direction:column;align-items:stretch;gap:.1rem}nav{width:100%;padding-bottom:.3rem}}
+main{padding:clamp(.8rem,3vw,1.6rem);animation:up .45s both}
+h1{font-size:clamp(1.6rem,5vw,2.3rem);font-weight:800}h2{font-size:clamp(1.15rem,3.5vw,1.5rem)}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#0f4c2a,#1e8a52 55%,#1e6fa8);border:0;border-radius:26px;padding:clamp(1.4rem,5vw,3.2rem);box-shadow:var(--sh)}
+.hero::after{content:"🌿";position:absolute;right:-12px;bottom:-34px;font-size:11rem;opacity:.13;transform:rotate(-15deg);pointer-events:none}
+.hero h1{color:#fff;font-size:clamp(1.9rem,7vw,3.4rem);margin:.5rem 0 .7rem;max-width:18ch}.hero p{max-width:58ch;font-size:clamp(1rem,2.6vw,1.15rem)}
+.kick{display:inline-block;background:rgba(255,255,255,.18);padding:.25rem .9rem;border-radius:99px;font-size:.78rem;letter-spacing:1px;font-weight:600}
+.hero .btn{background:#fff;color:#14532d;font-weight:700;border-radius:99px;padding:.6rem 1.4rem;margin:.3rem .5rem .3rem 0;box-shadow:0 4px 12px rgba(0,0,0,.2)}.hero .btn.g{background:transparent;color:#fff;border:2px solid #fff;box-shadow:none}
+.stats{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 .4rem}.stats span{background:rgba(255,255,255,.16);border-radius:16px;padding:.5rem 1rem;font-size:.82rem}.stats b{display:block;font-size:1.5rem;line-height:1.1}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:clamp(.7rem,2vw,1.1rem)}
+.card{border-radius:18px;box-shadow:var(--sh);transition:transform .2s,box-shadow .2s,border-color .2s}a.card:hover,a.card:focus-visible{transform:translateY(-4px);box-shadow:0 14px 30px rgba(20,83,45,.22)}
+.card.fauna{border-top:5px solid var(--b)}.card.flora{border-top:5px solid var(--m)}
+.hero+h2+.grid .card{text-align:center;padding:1.3rem}.hero+h2+.grid h3{margin:.2rem 0;font-size:1.2rem}
+.tag{background:color-mix(in srgb,var(--m) 14%,transparent);border-color:transparent;font-weight:600}
+section.f{border-radius:20px;box-shadow:var(--sh);padding:clamp(1rem,3vw,1.6rem)}section.f h2{border-bottom:2px solid var(--l);padding-bottom:.4rem;margin-top:0}
+.fh{display:flex;gap:1rem;align-items:center;color:#fff;border-radius:22px;padding:clamp(1rem,4vw,2rem);box-shadow:var(--sh);background:linear-gradient(135deg,#14532d,#2f855a)}.fh.fauna{background:linear-gradient(135deg,#14532d,#1e6fa8)}
+.fh h1{color:#fff;margin:0}.fh .sci{margin:.2rem 0 .5rem;opacity:.9}.fh .tag{color:#fff;background:rgba(255,255,255,.2)}.fh .big{font-size:clamp(2.6rem,10vw,4.5rem)}
+button.o,.btn,button{border-radius:99px;font-weight:600;transition:transform .15s}button:active,.btn:active{transform:scale(.96)}
+input,select{border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,.05)}input:focus,select:focus{border-color:var(--m)}
+.ctl{background:var(--c);padding:.9rem;border-radius:18px;box-shadow:var(--sh);border:1px solid var(--l)}.ctl label{flex:1 1 180px}.ctl input,.ctl select{width:100%}
+.tw svg{border-radius:20px;box-shadow:var(--sh);width:100%}.mk circle{filter:drop-shadow(0 3px 4px rgba(0,0,0,.35));transition:r .2s}.mk:hover circle{r:16}
+.warn{border-radius:12px;box-shadow:var(--sh)}
+footer{background:#0f4c2a;color:#e8efe9;margin-top:2rem;padding:1.6rem 1rem calc(1.6rem + env(safe-area-inset-bottom,0px))}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:480px){.fh{flex-direction:column;text-align:center}.hero::after{font-size:7rem}.stats span{flex:1 1 40%}}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap"></head><body>
+<header><a class="logo" href="#inicio">🌿 ECOTECH PIAUÍ</a><nav aria-label="Principal" id="nav"></nav></header>
+<main id="app" tabindex="-1">Carregando…</main>
+<footer>ECOTECH PIAUÍ · Projeto Integrador · 3º ano Informática · Biologia, Química e Filosofia<br>Sem cadastro, login ou coleta de dados do visitante.</footer>
+<script>
+const $=s=>document.querySelector(s),norm=t=>(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),slug=t=>norm(t).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const SRC='Guzzi (org.), 2012; lista de espécies enviada',LC={BG:'Barra Grande',CJP:'Cajueiro da Praia',CQP:'Coqueiro da Praia'};
+const D=[],seen={};
+function add(p,sci,pop,g,cat,o){let id=p+'-'+slug(sci);if(seen[id]){Object.assign(seen[id],{com:seen[id].com||o&&o.com,est:seen[id].est||o&&o.est});return}
+const r=Object.assign({id,sci,pop:pop||null,g,cat,amb:[],loc:[],desc:null,note:null},o);seen[id]=r;D.push(r)}
+// Macroalgas
+`Acetabularia calyculus|BG,CJP,CQP|Alga cenocítica radialmente simétrica, eixo central e ramificações laterais em verticilos; cloroplastos sem pirenoides.
+Bryopsis hypnoides / B. pennata|BG,CQP|B. hypnoides: porção ereta; cloroplastos discoides pequenos com um pirenoide; reprodução por isogametas. (BG; CQP para B. pennata)
+Caulerpa ashmeadii|BG,CJP|Râmulos cilíndricos de ápice dilatado, em duas fileiras (dísticos).
+Caulerpa cupressoides var. elegans (var. lycopodium f. elegans)|BG,CJP|Râmulos curtos, pínulas mucronadas, disposição dística.
+Caulerpa cupressoides var. lycopodium f. lycopodium|BG|Râmulos em disposição imbricada; exclusiva de Barra Grande.
+Caulerpa cupressoides var. serrata|BG,CJP|Ramos com râmulos escassos e serreados; ocorre em rocha e areia.
+Caulerpa fastigiata|CQP|Porção rastejante semelhante à ereta, exceto pelos rizoides; registrada só em Coqueiro da Praia.
+Caulerpa mexicana|BG,CJP|Râmulos achatados, falciformes, margem lisa; rocha, areia e sobre esponjas.
+Caulerpa prolifera|BG,CJP,CQP|Ramos assimiladores planos, margem inteira; rocha e areia.
+Caulerpa racemosa var. racemosa|CQP|Râmulos radiais com comprimento aproximadamente igual ao diâmetro do ápice.
+Caulerpa racemosa var. occidentalis|BG,CJP,CQP|Râmulos radiais com comprimento cerca do dobro do diâmetro do ápice.
+Caulerpa racemosa var. uvifera|BG,CQP|
+Caulerpa scalpelliformis|BG,CJP,CQP|Râmulos achatados, constrição na base e dentículos no ápice; rocha e areia.
+Caulerpa sertularioides|BG,CJP,CQP|Râmulos cilíndricos longos, ápice afilado, pínulas filiformes recurvadas; rocha e areia.
+Cladophora fascicularis|BG,CJP,CQP|
+Cladophora vagabunda|BG,CJP,CQP|Ramificações abundantes, dicotômicas a unilaterais.
+Rhizoclonium africanum|BG,CQP|Filamento unisseriado, pouco ramificado, formando emaranhados densos.
+Codium intertextum|BG|Hábito crostoso, fortemente aderido ao substrato; exclusiva de Barra Grande.
+Codium isthmocladum|BG,CJP,CQP|Hábito ereto, fixo ao substrato por apressório discoide.
+Codium taylorii|BG,CJP,CQP|
+Valonia aegagropila|BG|Células multinucleadas; crescimento por divisão lenticular em vesículas; exclusiva de Barra Grande.
+Avrainvillea longicaulis|CJP|Talo com incrustação de carbonato de cálcio; reprodução holocárpica.
+Ulva compressa|BG,CJP,CQP|Talo tubular comprimido e ramificado, parede celular espessa.
+Ulva intestinalis|CJP,CQP|Talo tubular, geralmente não ramificado, parede celular fina.
+Ulva lactuca|BG,CJP,CQP|Lâmina largamente expandida.
+Ulva fasciata|BG,CJP,CQP|Lâmina em forma de fita.`.split('\n').forEach(l=>{const[a,b,c]=l.split('|');add('alga',a,null,'flora','Macroalgas',{loc:b.split(','),desc:c||null,note:'Locais: BG = Barra Grande; CJP = Cajueiro da Praia; CQP = Coqueiro da Praia. A tabela e a chave do PDF não coincidem totalmente nos nomes.'})});
+// Fungos
+`Agaricus sp.|Agaricaceae / Agaricales|
+Lepiota tepeitensis; Lepiota sp.|Agaricaceae / Agaricales|Corpo de frutificação frágil e escamoso; solo arenoso úmido ou humoso.
+Leucocoprinus birnbaumii|Agaricaceae / Agaricales|Amarelado, margem plicada; venenoso, causa problemas estomacais; primeiro registro para o Nordeste.
+Leucocoprinus cepistipes; Leucocoprinus sp.|Agaricaceae / Agaricales|Para L. cepistipes: frágil e escamoso; solo arenoso úmido ou humoso.
+Crepidotus variabilis|Inocybaceae / Agaricales|Decompositor lignícola (cresce em madeira), frequente.
+Marasmius haematocephalus; M. plicatulus; M. siccus; Caripia montagnei; Gymnopus androsaceus|Marasmiaceae / Agaricales|Marasmius ocorre em madeira e folhas mortas; M. haematocephalus também em fezes de herbívoros. Família de ampla distribuição e alta frequência.
+Mycena sp.|Mycenaceae / Agaricales|Decompositor lignícola frequente.
+Panaeolus antillarum|Psathyrellaceae / Agaricales|Coprófilo facultativo: solo humoso e fezes de herbívoros.
+Parasola plicatilis; P. setulosa; Parasola sp.; Coprinopsis nivea; C. radiata; Psathyrella sp. 1; Psathyrella sp. 2|Psathyrellaceae / Agaricales|Encontrados exclusivamente em esterco de herbívoros; C. nivea é saprófita de esterco.
+Schizophyllum commune|Schizophyllaceae / Agaricales|Decompositor lignícola frequente.
+Hypholoma ericaeum|Strophariaceae / Agaricales|
+Psilocybe coprophila|Strophariaceae / Agaricales|Coletado na Ilha das Canárias (MA); segundo o documento, provavelmente pouca psilocibina, sem propriedades alucinógenas marcantes.
+Auricularia mesenterica|Auriculariaceae / Auriculariales|Lignícola comum, coletado na Ilha do Caju; possível ação fracamente patogênica.
+Auricularia polytricha|Auriculariaceae / Auriculariales|Textura macia e alto valor nutritivo; principal espécie de Auricularia cultivada para alimentação.
+Scleroderma verrucosum|Sclerodermataceae / Boletales|
+Phellinus sp.|Hymenochaetaceae / Hymenochaetales|
+Clathrus chrysomycelinus; Dictyophora duplicata|Phallaceae / Phallales|Decompositores em solo humoso; massa de esporos de odor forte atrai moscas e outros insetos dispersores.
+Hexagonia hydnoides; H. papyracea; Lentinus crinitus; Pycnosporus sanguineus|Polyporaceae / Polyporales|Lignícolas de ampla distribuição e importantes decompositores; H. hydnoides, P. sanguineus e L. crinitus foram mais frequentes.
+Polyporus badius|Polyporaceae / Polyporales|Mais coletada do gênero; estipe profundamente negro, píleo marrom-avermelhado, em pequenos grupos ou solitário.
+Polyporus alveolaris; P. tenuiculus; Polyporus sp. 1–3; Trametes sp.|Polyporaceae / Polyporales|A maioria do gênero Polyporus é lignícola e de ampla distribuição.
+Cymatoderma elegans|Meruliaceae / Polyporales|
+Artomyces pyxidatus|Amylostereaceae / Russulales|Comestível; registro único para a Ilha do Caju.
+Stereum sp.|Stereaceae / Russulales|
+Peroneutypa comosa|Diatrypaceae / Xylariales (Ascomycota)|Subtropical; grandes populações em troncos caídos, onde decompõe madeira.
+Daldinia concentrica|Xylariaceae / Xylariales (Ascomycota)|Estroma com padrão concêntrico; hábito predominantemente saprotrófico.
+Xylaria polymorpha; Xylaria sp.|Xylariaceae / Xylariales (Ascomycota)|Lignícolas com importante função decompositora.`.split('\n').forEach(l=>{const[a,b,c]=l.split('|');add('fungo',a,null,'flora','Fungos',{desc:c||null,fam:b,note:'Registro agrupado como no PDF (48 táxons de macrofungos, primeiros registros para Piauí e Maranhão). Família/ordem: '+b+'.'})});
+// Plantas
+'Avicennia germinans;Echinodorus paniculatus;Crinum americanum;Anacardium occidentale;Aspidosperma pyrifolium;Lemna valdiviana;Montrichardia linifera;Philodendron acutatum;Pistia stratiotes;Astrocaryum vulgare;Cocos nucifera;Copernicia prunifera;Elaeis guineensis;Mauritia flexuosa;Mikania cordifolia;Bixa orellana;Cordia sp.;Heliotropium polyphyllum;Chrysobalanus icaco;Conocarpus erectus;Laguncularia racemosa;Ipomoea asarifolia;Abrus precatorius;Aeschynomene viscidula;Caesalpinia pulcherrima;Centrosema brasilianum;Chamaecrista hispidula;Chamaecrista ramosa;Clitoria fairchildiana;Crotalaria pallida;Crotalaria retusa;Dioclea grandiflora;Indigofera microcarpa;Indigofera suffruticosa;Libidibia ferrea;Ludwigia lagunae;Machaerium lunatum;Macroptilium lathyroides;Mimosa caesalpiniifolia;Mimosa pigra;Mucuna sloanei;Neptunia plena;Parkinsonia aculeata;Senna alata;Senna occidentalis;Senna splendida;Stylosanthes humilis;Tephrosia purpurea;Zornia latifolia;Schultesia aptera;Psittacanthus sp.;Byrsonima gardneriana;Helicteres muscosa;Hibiscus bifurcatus;Hibiscus pernambucensis;Pavonia cancellata;Pavonia sessiliflora;Mouriri pusa;Nymphoides indica;Catasetum barbatum;Scoparia dulcis;Cenchrus echinatus;Chloris sp.;Cynodon dactylon;Dactyloctenium aegyptium;Eleocharis sp.;Eleusine indica;Eragrostis ciliaris;Eragrostis tenella;Panicum maximum;Paspalidium geminatum;Paspalum fasciculatum;Paspalum repens;Paspalum virgatum;Eichhornia crassipes;Pontederia cordata;Eichhornia diversifolia;Rhizophora mangle;Borreria densiflora;Borreria scabiosoides;Diodia teres;Genipa americana;Spermacoce verticillata;Mitracarpus baturitensis;Staelia virgata'.split(';').forEach(s=>add('planta',s,null,'flora','Plantas',{note:'Ilustrada nas figuras 3.3 a 3.103 do livro. Ambientes do capítulo: mangue, restinga, dunas, lagoas temporárias, igarapés e carnaubal; a associação espécie–ambiente não consta neste arquivo.'}));
+// Peixes
+const E='Lycengraulis grossidens,Bagre marinus,Elops saurus,Cynoscion acoupa,Cynoscion microlepidotus,Megalops atlanticus,Diapterus rhombeus,Centropomus undecimalis,Centropomus parallelus,Lutjanus jocu,Oligoplites palometa,Dasyatis guttata';
+const C='Carcharhinus porosus,Sphyrna sp.,Narcine brasiliensis,Dasyatis guttata,Megalops atlanticus,Anchoviella lepidentostole,Lycengraulis grossidens,Opisthonema oglinum,Pellona flavipinnis,Steindachnerina notonota,Prochilodus sp.,Schizodon cf. borellii,Leporinus sp.,Colossoma macropomum,Pygocentrus sp.,Serrasalmus gibbus,Tetragonopterus sp.,Triportheus cf. signatus,Hoplias malabaricus,Hoplosternum littorale,Pterygoplichthys sp.,Pseudoplatystoma fasciatum,Brachyplatystoma vaillantii,Sorubim lima,Ageneiosus cf. ucayalensis,Auchenipterus cf. menezesi,Sciades proops,Bagre marinus,Bagre bagre,Hassar affinis,Doradidae (não identificado),Sternopygus macrurus,Centropomus undecimalis,Caranx latus,Chloroscombrus chrysurus,Oligoplites palometa,Selene setapinnis,Selene vomer,Lutjanus synagris,Lobotes surinamensis,Diapterus rhombeus,Conodon nobilis,Genyatremus luteus,Haemulon parra,Cynoscion acoupa,Cynoscion jamaicensis,Micropogonias furnieri,Nebris microps,Ephippidae (não identificado),Trichiurus lepturus,Euthynnus alletteratus,Astronotus ocellatus,Cichla sp.,Oreochromis sp.,Paralichthys brasiliensis';
+E.split(',').forEach(s=>add('peixe',s,null,'fauna','Peixes',{est:1}));C.split(',').forEach(s=>add('peixe',s,null,'fauna','Peixes',{com:1}));
+D.filter(r=>r.cat=='Peixes').forEach(r=>{r.note=[r.est&&'Citada para o estuário do Delta (cap. 4).',r.com&&'Espécie comercial vendida em Parnaíba (cap. 5).'].filter(Boolean).join(' ')+' Isto é contexto de origem, não ponto de coleta ou fotografia.'});
+// Tartarugas
+'Caretta caretta,Chelonia mydas,Eretmochelys imbricata,Lepidochelys olivacea,Dermochelys coriacea'.split(',').forEach(s=>add('tartaruga',s,null,'fauna','Tartarugas marinhas'));
+// Morcegos
+'Artibeus lituratus|R,Artibeus planirostris|R,Chiroderma doriae|R,Carollia perspicillata|R,Glossophaga soricina|R,Desmodus rotundus|R,Lophostoma silvicolum|M,Micronycteris megalotis|M,Micronycteris minuta|M,Myotis nigricans|M,Diaemus youngi|M,Vampyrum spectrum|M,Phyllostomus elongatus|M'.split(',').forEach(x=>{const[s,k]=x.split('|');add('morcego',s,null,'fauna','Morcegos',{amb:[k=='R'?'Restinga':'Manguezal'],loc:[k=='R'?'Restinga da Pedra do Sal':'Mangue de Parnaíba'],note:'Registro de 2011 na restinga da Pedra do Sal (6 espécies) e no mangue de Parnaíba (7 espécies), conforme legendas.'})});
+// Aves
+'Penelope jacucaca:jacucaca;Botaurus pinnatus:socó-boi-baio;Nycticorax nycticorax:savacu;Bubulcus ibis:garça-vaqueira;Egretta thula:garça-branca-pequena;Egretta caerulea:garça-azul;Egretta tricolor:garça-tricolor;Eudocimus ruber:guará;Platalea ajaja:colhereiro;Coragyps atratus:urubu-de-cabeça-preta;Rostrhamus sociabilis:gavião-caramujeiro;Urubitinga urubitinga:gavião-preto;Rupornis magnirostris:gavião-carijó;Milvago chimachima:carrapateiro;Falco sparverius:quiriquiri;Falco peregrinus:falcão-peregrino;Vanellus chilensis:quero-quero;Charadrius semipalmatus:batuíra-de-bando;Charadrius collaris:batuíra-de-coleira;Himantopus melanurus:pernilongo-de-costas-brancas;Numenius phaeopus:maçarico-galego;Actitis macularius:maçarico-pintado;Tringa solitaria:maçarico-solitário;Tringa melanoleuca:maçarico-grande-de-perna-amarela;Tringa flavipes:maçarico-de-perna-amarela;Calidris alba:maçarico-branco;Calidris pusilla:maçarico-rasteirinho;Sternula antillarum:trinta-réis-miúdo;Sterna hirundo:trinta-réis-boreal;Rynchops niger:talha-mar;Columbina passerina:rolinha-cinzenta;Columbina talpacoti:rolinha-roxa;Columbina squammata:fogo-apagou;Columbina picui:rolinha-picuí;Aratinga acuticaudata:aratinga-de-testa-azul;Coccyzus euleri:papa-lagarta-de-euler;Crotophaga major:anu-coroca;Crotophaga ani:anu-preto;Megascops choliba:corujinha-do-mato;Athene cunicularia:coruja-buraqueira;Amazilia leucogaster:beija-flor-de-barriga-branca;Amazilia versicolor:beija-flor-de-banda-branca;Trogon curucui:surucuá-de-barriga-vermelha;Megaceryle torquata:martim-pescador-grande;Chloroceryle inda:martim-pescador-da-mata;Nystalus maculatus:rapazinho-dos-velhos;Campephilus melanoleucus:pica-pau-de-topete-vermelho;Formicivora grisea:papa-formiga-pardo;Thamnophilus doliatus:choca-barrada;Taraba major:choró-boi;Dendroplex picus:arapaçu-de-bico-branco;Furnarius leucopus:casaca-de-couro-amarelo;Synallaxis frontalis:petrim;Tolmomyias flaviventris:bico-chato-amarelo;Todirostrum cinereum:ferreirinho-relógio;Hemitriccus margaritaceiventer:sebinho-olho-de-ouro;Hemitriccus mirandae:maria-do-nordeste;Euscarthmus meloryphus:barulhento;Camptostoma obsoletum:risadinha;Elaenia flavogaster:guaracava-de-barriga-amarela;Phyllomyias fasciatus:piolhinho;Myiarchus ferox:maria-cavaleira;Pitangus sulphuratus:bem-te-vi;Tyrannus melancholicus:suiriri;Cyclarhis gujanensis:pitiguari;Hylophilus amaurocephalus:vite-vite-de-olho-cinza;Hylophilus pectoralis:vite-vite-de-cabeça-cinza;Tachycineta albiventer:andorinha-do-rio;Troglodytes musculus:corruíra;Mimus gilvus:sabiá-da-praia;Coereba flaveola:cambacica;Tachyphonus rufus:pipira-preta;Lanio pileatus:tico-tico-rei-cinza;Paroaria dominicana:cardeal-do-nordeste;Ammodramus humeralis:tico-tico-do-campo;Sporophila albogularis:golinho;Basileuterus culicivorus:pula-pula;Icterus jamacaii:corrupião;Sturnella superciliaris:polícia-inglesa-do-sul'.split(';').forEach(x=>{const[s,p]=x.split(':');add('ave',s,p,'fauna','Aves',{note:'Espécie fotografada nas figuras 8.7 a 8.94 do livro.'})});
+D.sort((a,b)=>a.sci.localeCompare(b.sci));
+const CATS=[...new Set(D.map(r=>r.cat))].sort(),ENVS=['Manguezal','Restinga','Caatinga/Cerrado','Área Urbana'];
+const NA='<span class="na">Não informado na fonte consultada</span>',IC={fauna:'🐾',flora:'🌿'},GL={fauna:'Fauna',flora:'Flora'};
+const F={q:'',g:'all',cat:'',amb:'',n:60};
+const stat=r=>r.desc?'descrição parcial na fonte':'nome registrado; descrição individual não disponível';
+function cardHTML(r){return `<a class="card ${r.g}" href="#${r.id}"><strong>${r.pop||'<span class="na">Nome popular não informado</span>'}</strong><br><span class="sci">${r.sci}</span><br><span class="tag">${IC[r.g]} ${GL[r.g]}</span><span class="tag">${r.cat}</span><br><small>${r.desc?'Descrição parcial disponível':'Descrição individual não disponível no material consultado'}</small></a>`}
+function nav(p){$('#nav').innerHTML=[['inicio','Início'],['mapa','Mapa'],['explorar','Explorar espécies'],['sobre','Sobre'],['fontes','Fontes e créditos']].map(([h,t])=>`<a href="#${h}" ${h==p?'aria-current="page"':''}>${t}</a>`).join('')}
+const V={
+inicio(){return `<div class="hero"><span class="kick">🌎 PROJETO INTEGRADOR · 3º INFORMÁTICA</span><h1>Explore a biodiversidade do Delta do Parnaíba</h1><p>Portal educativo que reúne os registros de fauna e flora do litoral piauiense com olhar da Biologia, da Química e da Filosofia. Hoje o catálogo traz <strong>${D.length}</strong> registros cadastrados a partir da fonte do projeto.</p><div><a class="btn" href="#mapa">🗺️ Abrir o mapa</a><a class="btn g" href="#explorar" data-g="all">🔎 Ver catálogo</a></div><div class="stats"><span><b>${D.length}</b>registros</span><span><b>${D.filter(r=>r.g=='fauna').length}</b>fauna</span><span><b>${D.filter(r=>r.g=='flora').length}</b>flora</span><span><b>3</b>disciplinas</span></div></div>
+<h2>Atalhos</h2><div class="grid"><a class="card" href="#mapa"><h3>🗺️ Mapa</h3>Localidades e registros associados.</a><a class="card" href="#explorar" data-g="fauna"><h3>🐾 Fauna</h3>Aves, peixes, morcegos e tartarugas.</a><a class="card" href="#explorar" data-g="flora"><h3>🌿 Flora</h3>Plantas, macroalgas e fungos.</a><a class="card" href="#explorar" data-g="all"><h3>🔎 Catálogo</h3>Busque por nome popular ou científico.</a></div>
+<section class="f"><h2>Sobre o projeto</h2><p>Criado por estudantes do 3º ano do Ensino Médio do Piauí como Aprendizagem Baseada em Projetos. Todos os dados vêm de fonte citada; o que não está documentado é sinalizado, nunca inventado. <a href="#sobre">Saiba mais</a>.</p></section>`},
+mapa(){const P=[['Ilha Grande',70,125,'fauna'],['Parnaíba',150,150,'fauna'],['Luís Correia',235,110,''],['Cajueiro da Praia',315,135,'flora']];
+return `<h1>Mapa regional</h1><p class="warn">Mapa esquemático: posições aproximadas, sem escala. Os marcadores indicam apenas registros documentados na fonte.</p>
+<div class="tw"><svg viewBox="0 0 380 230" role="group" aria-label="Mapa esquemático do Delta do Parnaíba com quatro localidades" style="width:100%;max-width:720px"><rect width="380" height="230" fill="var(--w)" rx="12"/><text x="190" y="22" text-anchor="middle" fill="var(--b)" font-size="13">Oceano Atlântico</text><path d="M0 85 Q70 70 120 90 T240 80 T380 95 V230 H0Z" fill="var(--l)"/><path d="M100 100 q20 25 10 50 M175 95 q15 30 0 60" stroke="var(--b)" stroke-width="5" fill="none" opacity=".6"/>
+${P.map(([n,x,y,g],i)=>`<g class="mk" tabindex="0" role="button" aria-label="${n}${g?', registros de '+GL[g]:', sem registros associados'}" data-i="${i}"><circle cx="${x}" cy="${y}" r="13" fill="${g=='flora'?'#2f855a':g?'#1e6fa8':'#777'}" stroke="#fff" stroke-width="2"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="13">${g?IC[g]:'•'}</text><text x="${x}" y="${y+30}" text-anchor="middle" font-size="12" fill="var(--t)" font-weight="700">${n}</text></g>`).join('')}</svg></div>
+<p>Legenda: <span class="tag">🐾 Fauna (azul)</span><span class="tag">🌿 Flora (verde)</span><span class="tag">• sem registro associado (cinza)</span></p><section class="f" id="pn" aria-live="polite">Selecione uma localidade no mapa.</section>`},
+explorar(){return `<h1>Explorar espécies</h1><div class="ctl"><label>Buscar por nome popular ou científico<input id="q" type="search" value="${F.q}" placeholder="ex.: guará, Eudocimus"></label><label>Categoria<select id="cat"><option value="">Todas</option>${CATS.map(c=>`<option ${F.cat==c?'selected':''}>${c}</option>`).join('')}</select></label><label>Ambiente<select id="amb"><option value="">Todos</option>${ENVS.map(c=>`<option ${F.amb==c?'selected':''}>${c}</option>`).join('')}<option value="__" ${F.amb=='__'?'selected':''}>Ambiente não informado</option></select></label></div>
+<div class="ctl" role="group" aria-label="Grupo">${[['all','Todas'],['fauna','🐾 Fauna'],['flora','🌿 Flora']].map(([k,t])=>`<button class="o" data-g="${k}" aria-pressed="${F.g==k}">${t}</button>`).join('')}</div><p id="cnt" aria-live="polite"></p><div class="grid" id="res"></div><p><button id="more">Mostrar mais</button></p>`},
+sobre(){return `<h1>Sobre o projeto</h1><section class="f"><h2>Justificativa e objetivos</h2><p>O projeto responde à falta de registros digitais acessíveis sobre a biodiversidade local. Objetivo geral: criar e publicar uma aplicação web interativa que catalogue espécies da fauna e da flora regionais, reunindo Biologia, Química e Filosofia numa interface simples para celular ou computador.</p><ul><li>Planejar telas intuitivas e navegação rápida.</li><li>Organizar as informações das três disciplinas em estrutura lógica de dados.</li><li>Construir mapa, filtros e fichas de espécies.</li><li>Testar em celulares e computadores e publicar um link.</li></ul></section><section class="f"><h2>Integração entre disciplinas</h2><p><b>Biologia:</b> características, habitat, ecologia. <b>Química:</b> substâncias e propriedades documentadas. <b>Filosofia:</b> ética ambiental e responsabilidade coletiva.</p><p><b>Critério de grupos:</b> neste portal, macroalgas, fungos e plantas ficam em “Flora”; as demais categorias, em “Fauna”.</p></section><section class="f"><h2>Equipe e autoria</h2><p><b>Turma:</b> 3º ano – Informática.</p></section><p>Este site não identifica espécies por foto, não usa cadastro e não orienta capturar, tocar ou perturbar animais ou plantas.</p>`},
+fontes(){return `<h1>Fontes e créditos</h1><section class="f"><h2>Fonte do catálogo</h2><p>GUZZI, A. (org.). <i>Biodiversidade do Delta do Parnaíba: litoral piauiense</i>. Teresina: EDUFPI, 2012. Lista de apoio: “Espécies registradas no Delta do Parnaíba”, cujo texto completo foi acessado somente até a página 54.</p></section><section class="f"><h2>Limitações dos dados</h2><ul><li>Algas e fungos têm algumas características descritas; plantas, peixes, tartarugas, morcegos e aves aparecem principalmente em legendas, sem descrição individual.</li><li><b>Anfíbios:</b> 20 espécies de anuros são mencionadas (ilhas Grande de Santa Isabel e das Canárias), mas os nomes da Tabela 6.2 não puderam ser lidos; por isso não há fichas.</li><li>O catálogo não é um inventário completo da biodiversidade do Delta.</li><li>Nenhum status de conservação, princípio ativo ou coordenada foi acrescentado além da fonte.</li></ul></section><section class="f"><h2>Créditos fotográficos</h2><p class="na">Ainda não há fotografias. Cada imagem futura deve ter autor, data e licença/permissão de uso.</p></section>`}};
+function ficha(r){const row=(k,v)=>`<p><b>${k}:</b> ${v||NA}</p>`;
+return `<p><a href="#explorar">← Voltar ao catálogo</a> · <a href="#mapa">Mapa</a></p><div class="fh ${r.g}"><span class="big" aria-hidden="true">${IC[r.g]}</span><div><h1>${r.pop||r.sci}</h1><p class="sci">${r.sci}</p><span class="tag">${GL[r.g]}</span><span class="tag">${r.cat}</span></div></div>
+<section class="f"><h2>Identificação</h2>${row('Nome popular',r.pop)}${row('Nome científico','<i>'+r.sci+'</i>')}${row('Grupo',IC[r.g]+' '+GL[r.g])}${row('Categoria',r.cat)}${row('Ambiente',r.amb.join(', '))}${row('Localidade citada',r.loc.map(c=>LC[c]||c).join(', '))}${row('Fonte',SRC)}${row('Observações',r.note)}<p><small>Situação dos dados: ${stat(r)}.</small></p></section>
+<section class="f"><h2>🧬 Biologia</h2>${row('Características / ecologia',r.desc)}${row('Habitat',null)}${row('Alimentação',null)}${row('Reprodução',null)}${row('Situação de conservação',null)}</section>
+<section class="f"><h2>⚗️ Química</h2>${row('Substâncias ou princípios ativos',null)}${row('Contexto ambiental',null)}</section>
+<section class="f"><h2>🤔 Filosofia</h2>${row('Reflexão específica da espécie',null)}<p><small>Contexto geral (não específico desta espécie): preservar a biodiversidade é uma responsabilidade coletiva, que envolve ética ambiental e o respeito às comunidades tradicionais do litoral.</small></p></section>
+<section class="f"><h2>📷 Registro fotográfico</h2><p class="na">Sem fotografia real cadastrada. Quando houver: autor, data e licença/permissão.</p><h2>📍 Localização</h2><p>${r.loc.length?r.loc.map(c=>LC[c]||c).join(', ')+' (localização aproximada)':NA}</p></section>`}
+function filt(){const q=norm(F.q.trim());return D.filter(r=>(F.g=='all'||r.g==F.g)&&(!F.cat||r.cat==F.cat)&&(!F.amb||(F.amb=='__'?!r.amb.length:r.amb.includes(F.amb)))&&(!q||norm(r.sci+' '+(r.pop||'')).includes(q)))}
+function upd(){const a=filt();$('#cnt').textContent=a.length+' resultado(s)';$('#res').innerHTML=a.length?a.slice(0,F.n).map(cardHTML).join(''):'<p class="warn">Nada encontrado. Tente outro nome ou limpe os filtros.</p>';$('#more').style.display=a.length>F.n?'':'none'}
+function bindEx(){$('#q').oninput=e=>{F.q=e.target.value;F.n=60;upd()};$('#cat').onchange=e=>{F.cat=e.target.value;F.n=60;upd()};$('#amb').onchange=e=>{F.amb=e.target.value;F.n=60;upd()};
+document.querySelectorAll('button[data-g]').forEach(b=>b.onclick=()=>{F.g=b.dataset.g;F.n=60;document.querySelectorAll('button[data-g]').forEach(x=>x.setAttribute('aria-pressed',x==b));upd()});$('#more').onclick=()=>{F.n+=60;upd()};upd()}
+const lk=a=>a.map(r=>`<a href="#${r.id}"><i>${r.sci}</i></a>`).join(' · ');
+const PL=[()=>`<h2>Ilha Grande</h2><p>O material cita 20 espécies de anuros nas ilhas Grande de Santa Isabel e das Canárias, mas os nomes não puderam ser lidos; por isso não há fichas individuais.</p>`,
+()=>`<h2>Parnaíba</h2><p><b>Morcegos do mangue de Parnaíba (2011):</b> ${lk(D.filter(r=>r.cat=='Morcegos'&&r.amb[0]=='Manguezal'))}</p><p>Também há ${D.filter(r=>r.com).length} peixes citados como espécies comerciais vendidas em Parnaíba (não são pontos de coleta). <a href="#explorar" data-cat="Peixes">Ver peixes</a></p>`,
+()=>`<h2>Luís Correia</h2><p class="na">Nenhum registro associado a esta localidade no material consultado.</p>`,
+()=>`<h2>Cajueiro da Praia</h2><p><b>Macroalgas verdes com registro em CJP:</b></p><p>${lk(D.filter(r=>r.loc.includes('CJP')))}</p>`];
+function route(){const h=(location.hash||'#inicio').slice(1),r=seen[h];let p=h;const m=$('#app');
+if(r){m.innerHTML=ficha(r);p='explorar'}else{if(!V[h])p='inicio';m.innerHTML=V[p]();if(p=='explorar')bindEx();
+if(p=='mapa')document.querySelectorAll('.mk').forEach(g=>{const f=()=>{$('#pn').innerHTML=PL[g.dataset.i]();$('#pn').querySelectorAll('[data-cat]').forEach(a=>a.onclick=()=>{F.cat='Peixes';F.g='all'})};g.onclick=f;g.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();f()}}});
+if(p=='inicio')m.querySelectorAll('a[data-g]').forEach(a=>a.onclick=()=>{F.g=a.dataset.g;F.cat='';F.amb='';F.q=''})}
+nav(p);window.scrollTo(0,0)}
+addEventListener('hashchange',route);try{route()}catch(e){$('#app').innerHTML='<p class="warn">Ocorreu um erro ao carregar. Recarregue a página.</p>'}
+</script></body></html>
